@@ -1,4 +1,3 @@
-Structure of a  document
 
 When you contribute a new feature to WSO2 products, you must include a feature document that 
 fully describes the feature
