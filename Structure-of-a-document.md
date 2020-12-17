@@ -21,7 +21,7 @@ The introduction is your 30-second elevator pitch for your feature.
  Specify the required environment (e.g. tested JDK, OS, and DB versions)
 If your feature requires anything extra before setting up, mention it here.
 
-## Step <number> - <heading>
+## Step `number` -`heading`
  e.g. Step 1 - Create a prototype API with mock response payloads
  Walk through the feature using this section or with multiple steps.
  Mention the configurations that need to be done.
