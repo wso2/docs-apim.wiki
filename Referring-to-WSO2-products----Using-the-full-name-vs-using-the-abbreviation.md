@@ -1,0 +1,9 @@
+
+Always use the full name in the first usage in an article or Wiki page (see the product's page on the web site for the correct name), and then indicate the abbreviation in parentheses. You can then use that abbreviation throughout the rest of the article or page.
+
+E.g.
+WSO2 API Manager (WSO2 API-M) is 100% open source. You can install WSO2 API-M and get up and running in minutes.
+
+**Note**
+For SEO, it is always best to use the full name unless it is a well-known, market-accepted term. For example while ESB is a known abbreviation, OB, and IS are not.
+All WSO2 product names have a spa
