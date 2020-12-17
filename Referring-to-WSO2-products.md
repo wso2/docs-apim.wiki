@@ -1,3 +1,4 @@
+#  Using the full name vs using the abbreviation
 
 * Always use the full name in the first usage in an article or Wiki pageand then indicate the abbreviation in parentheses. 
 * See the product's page on the web site for the correct name. 
