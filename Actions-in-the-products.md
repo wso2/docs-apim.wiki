@@ -2,8 +2,8 @@
 We use the following verbs to describe actions the user takes when interacting with our products:
 
 ### Scenario 1
-* Click a button or link (not "click on" or "press") and bold the name of the item. 
-*** Do not** include the words "button" or "link" unless it's not obvious which object you're talking about. 
+Click a button or link (not "click on" or "press") and bold the name of the item. 
+** Do not** include the words "button" or "link" unless it's not obvious which object you're talking about. 
 E.g, in a dialog with just Cancel and Save, write: "Click Save", but if there's a link and a button with Save in its label, you would write "Click the Save button".
 
 
